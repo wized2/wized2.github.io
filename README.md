@@ -5,4 +5,4 @@ Personal portfolio for **Mudasir Wazir** (`wized2`).
 - Live: https://wized2.github.io/
 - Mirror: https://mudasir-wazir.vercel.app
 
-Claude-inspired layout, local typefaces, Lucide icons.
+Terminal theme (Hallmark): Martian Mono self-hosted, no third-party scripts.
