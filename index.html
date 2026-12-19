@@ -8,8 +8,9 @@
   <meta name="author" content="Mudasir Wazir">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="canonical" href="https://wized2.github.io/">
-  <meta name="theme-color" content="#141413">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#faf9f5" media="(prefers-color-scheme: light)">
+  <meta name="color-scheme" content="dark light">
   <meta name="geo.region" content="PK-PB">
   <meta name="geo.placename" content="Rahim Yar Khan, Punjab, Pakistan">
   <meta property="og:type" content="website">
@@ -22,7 +23,7 @@
   <meta name="twitter:title" content="Mudasir Wazir (wized2)">
   <meta name="twitter:description" content="Full-stack developer · Rahim Yar Khan, Pakistan">
   <link rel="icon" href="https://avatars.githubusercontent.com/u/245696177?v=4" type="image/png">
-  <script>document.documentElement.classList.add("js");</script>
+  <script>document.documentElement.classList.add("js");try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","@id":"https://wized2.github.io/#person","name":"Mudasir Wazir","alternateName":["wized2"],"url":"https://wized2.github.io/","image":"https://avatars.githubusercontent.com/u/245696177?v=4","jobTitle":"Full-Stack Developer","telephone":"+923073477752","email":"acartoon7668@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Rahim Yar Khan","addressRegion":"Punjab","addressCountry":"PK"},"sameAs":["https://github.com/wized2","https://get-fern.vercel.app"],"knowsAbout":["Full-Stack Web Development","Kotlin Android","Jetpack Compose","React","Next.js","SEO","Open Source"]}
@@ -47,30 +48,16 @@
           <a href="#about">About</a>
           <a href="#contact">Contact</a>
         </nav>
-        <a class="btn btn-sm" href="https://wa.me/923073477752" rel="noopener">WhatsApp</a>
+        <div class="bar-actions">
+          <button class="btn btn-ghost btn-sm theme-toggle" type="button" aria-label="Switch to light theme">Light</button>
+          <a class="btn btn-sm" href="https://wa.me/923073477752" rel="noopener">WhatsApp</a>
+        </div>
       </div>
     </div>
   </header>
 
   <main id="main">
     <section class="hero" id="top">
-      <div class="art" role="img" aria-label="The wordmark wized2, printed in characters taken from the project names on this page">
-        <pre class="art-static" aria-hidden="true">                          FernLatc                                             hEndroi     dFilesJu
-                          mpDHarne                                             ssAndro   idKotlinJetpa
-                          ckCompos                                             eMateri alYouShizukuPriv
-acyLoc    alFirst    OfflineNoAds  NoTrackersFern     LatchEndr        oidFilesJumpDHa rnessAndroidKotli
-nJetpac  kComposeM  aterialYouShiz ukuPrivacyLocal  FirstOfflineNo   AdsNoTrackersFernLatchEnd  roidFile
-sJumpDHa rnessAndr  oidKotlinJetpa ckComposeMateri alYouShizukuPriv acyLocalFirstOffli  neNoA  dsNoTrack
- ersFernLatchEndroidFilesJumpDHarn essAndroidKotl inJetpackComposeMaterialYouShizukuPr        ivacyLoca
- lFirstOfflineNoAdsNoTrackersFernL     atchEndro  idFilesJumpDHarnessAndroi   dKotlinJ     etpackCompo
-  seMaterialYouShizukuPri vacyLoca    lFirstOff   lineNoAdsNoTrackersFernLa    tchEndr   oidFilesJum
-  pDHarnessAndroidKotlinJ etpackCo  mposeMate     rialYouShizukuPrivacyLoca   lFirstOf  flineNoAds
-   NoTrackers FernLatchE  ndroidFi lesJumpDHarnes sAndroid  KotlinJetpackCom  poseMate rialYouShizukuPri
-   vacyLocalF irstOfflin  eNoAdsNoTrackersFernLatchEndroidFilesJump DHarnessAndroidKotlinJetpackComposeM
-    aterialY   ouShizuk   uPrivacyLocalFirstOffline NoAdsNoTracker   sFernLatchEndroidFilesJumpDHarnessA
-    ndroidKo    tlinJet    packComposeMaterialYouS    hizukuPriv       acyLocalFirstOfflineNoAdsNoTracke</pre>
-        <canvas class="art-canvas" aria-hidden="true"></canvas>
-      </div>
       <div class="container hero-inner">
         <h1>Ship real apps. Keep them local.</h1>
         <p class="lead">
