@@ -36,6 +36,21 @@
       if (media && media.addEventListener) media.addEventListener("change", function () { paint(btn); });
     }
 
+    var header = document.getElementById("top-bar");
+    var mt = document.querySelector(".menu-toggle");
+    if (header && mt) {
+      var setMenu = function (open) {
+        header.classList.toggle("nav-open", open);
+        mt.setAttribute("aria-expanded", open ? "true" : "false");
+        mt.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+        var u = mt.querySelector("use");
+        if (u) u.setAttribute("href", open ? "#i-x" : "#i-menu");
+      };
+      mt.addEventListener("click", function () { setMenu(!header.classList.contains("nav-open")); });
+      Array.prototype.forEach.call(header.querySelectorAll(".nav a"), function (a) { a.addEventListener("click", function () { setMenu(false); }); });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
+      window.addEventListener("resize", function () { if (window.innerWidth > 640) setMenu(false); });
+    }
     var links = document.querySelectorAll("[data-dialog]");
     Array.prototype.forEach.call(links, function (a) {
       var d = document.getElementById(a.getAttribute("data-dialog"));

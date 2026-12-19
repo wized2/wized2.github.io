@@ -24,7 +24,7 @@
   <meta name="twitter:description" content="Full-stack developer · Rahim Yar Khan, Pakistan">
   <link rel="icon" href="https://avatars.githubusercontent.com/u/245696177?v=4" type="image/png">
   <script>document.documentElement.classList.add("js");try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=4">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","@id":"https://wized2.github.io/#person","name":"Mudasir Wazir","alternateName":["wized2"],"url":"https://wized2.github.io/","image":"https://avatars.githubusercontent.com/u/245696177?v=4","jobTitle":"Full-Stack Developer","telephone":"+923073477752","email":"acartoon7668@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Rahim Yar Khan","addressRegion":"Punjab","addressCountry":"PK"},"sameAs":["https://github.com/wized2","https://get-fern.vercel.app"],"knowsAbout":["Full-Stack Web Development","Kotlin Android","Jetpack Compose","React","Next.js","SEO","Open Source"]}
   </script>
@@ -41,13 +41,16 @@
     <symbol id="i-badge-check" viewBox="0 0 24 24"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" /><path d="m16 9-5.5 5.5L8 12" /></symbol>
     <symbol id="i-file-text" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></symbol>
     <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6" /><path d="m8 6-6 6 6 6" /></symbol>
+  
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16" /><path d="M4 12h16" /><path d="M4 19h16" /></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></symbol>
   </svg>
 
-  <header class="site-header">
+  <header class="site-header" id="top-bar">
     <div class="bar">
       <div class="container bar-inner">
         <a class="brand" href="#top" aria-label="Home">wized2</a>
-        <nav class="nav" aria-label="Primary">
+        <nav class="nav" id="primary-nav" aria-label="Primary">
           <a href="#services">Services</a>
           <a href="#work">Work</a>
           <a href="#courses">Courses</a>
@@ -56,7 +59,8 @@
         </nav>
         <div class="bar-actions">
           <button class="btn btn-ghost btn-sm theme-toggle" type="button" aria-label="Switch to light theme"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-sun"></use></svg></button>
-          <a class="btn btn-sm" href="https://wa.me/923073477752" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-message-circle"></use></svg>WhatsApp</a>
+          <a class="btn btn-sm" href="https://wa.me/923073477752" rel="noopener" aria-label="WhatsApp"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-message-circle"></use></svg><span class="btn-label">WhatsApp</span></a>
+          <button class="btn btn-ghost btn-sm menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-menu"></use></svg></button>
         </div>
       </div>
     </div>
@@ -314,6 +318,6 @@
     <p>Mudasir Wazir (wized2) is a full-stack developer based in Rahim Yar Khan, Punjab, Pakistan. He builds PWAs, React/Next sites, and open-source Android apps including Fern and Latch. Contact: WhatsApp +92 307 3477752, acartoon7668@gmail.com, GitHub https://github.com/wized2.</p>
   </section>
 
-  <script src="script.js?v=3" defer></script>
+  <script src="script.js?v=4" defer></script>
 </body>
 </html>
