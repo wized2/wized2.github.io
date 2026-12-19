@@ -15,7 +15,8 @@
 
   function paint(btn) {
     var next = current() === "dark" ? "light" : "dark";
-    btn.textContent = next === "light" ? "Light" : "Dark";
+    var use = btn.querySelector("use");
+    if (use) use.setAttribute("href", next === "light" ? "#i-sun" : "#i-moon");
     btn.setAttribute("aria-label", "Switch to " + next + " theme");
   }
 
