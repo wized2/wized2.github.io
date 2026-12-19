@@ -144,5 +144,12 @@
     var art = document.querySelector(".art");
     var cv = art && art.querySelector("canvas");
     if (art && cv) initArt(art, cv);
+    var links = document.querySelectorAll("[data-dialog]");
+    Array.prototype.forEach.call(links, function (a) {
+      var d = document.getElementById(a.getAttribute("data-dialog"));
+      if (!d || typeof d.showModal !== "function") return;
+      a.addEventListener("click", function (e) { e.preventDefault(); d.showModal(); });
+      d.addEventListener("click", function (e) { if (e.target === d) d.close(); });
+    });
   });
 })();
