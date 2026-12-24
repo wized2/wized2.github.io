@@ -1,6 +1,6 @@
 (function () {
   var root = document.documentElement;
-  var media = window.matchMedia ? window.matchMedia("(prefers-color-scheme: light)") : null;
+  var media = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
 
   function ready(fn) {
     if (document.readyState !== "loading") fn();
@@ -10,7 +10,7 @@
   function current() {
     var t = root.getAttribute("data-theme");
     if (t === "light" || t === "dark") return t;
-    return media && media.matches ? "light" : "dark";
+    return media && media.matches ? "dark" : "light";
   }
 
   function paint(btn) {
