@@ -241,6 +241,7 @@ main a:not(.btn):not(.proj):not(.hc-link):hover,
   height: 0.45rem;
   border-radius: 50%;
   background: var(--color-accent);
+  flex: none;
 }
 .hero h1 {
   font-size: var(--text-display);
@@ -442,9 +443,10 @@ main a:not(.btn):not(.proj):not(.hc-link):hover,
 }
 .proj-top {
   display: flex;
-  align-items: baseline;
+  flex-wrap: wrap;
+  align-items: center;
   justify-content: space-between;
-  gap: var(--space-md);
+  gap: 0.65rem var(--space-md);
 }
 .proj h3 {
   font-family: var(--font-display);
@@ -896,12 +898,21 @@ main a:not(.btn):not(.proj):not(.hc-link):hover,
 }
 
 @media (max-width: 48rem) {
+  .proj-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
   .dialog-body {
     grid-template-columns: minmax(0, 1fr);
   }
 }
 
 @media (max-width: 40rem) {
+  .eyebrow {
+    font-size: 0.72rem;
+    padding: 0.3rem 0.75rem;
+    white-space: nowrap;
+  }
   .bar-inner {
     grid-template-columns: minmax(0, 1fr) auto;
     column-gap: var(--space-xs);
