@@ -879,8 +879,7 @@ main a:not(.btn):not(.proj):not(.hc-link):hover,
   }
   .head .lead { justify-self: start; }
   .rows,
-  .index,
-  .course-grid {
+  .index {
     grid-template-columns: minmax(0, 1fr);
   }
   .ref {
@@ -908,6 +907,9 @@ main a:not(.btn):not(.proj):not(.hc-link):hover,
 }
 
 @media (max-width: 40rem) {
+  .course-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
   .eyebrow {
     font-size: 0.72rem;
     padding: 0.3rem 0.75rem;
